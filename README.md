@@ -2,7 +2,7 @@
 
 A small 3D arcade game made in Unity and C# as a university project. You play as a bucket with legs, catching falling fruit and dodging bombs before the timer runs out.
 
-![Gameplay](media/gameplay.gif)
+![Gameplay](media/gameplay.webp)
 
 [Watch the clip as video](media/gameplay.mp4)
 
